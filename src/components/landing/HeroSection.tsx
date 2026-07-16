@@ -43,8 +43,7 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            Learn Together.{" "}
-            <span className="text-gradient-primary">Grow Faster.</span>
+            Welcome to <span className="text-gradient-primary">SwapGyaan AI</span>
           </motion.h1>
 
           {/* Sub-headline */}
@@ -54,7 +53,7 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            Exchange skills with verified peers, get matched by AI, learn through live sessions,
+            SwapGyaan AI is a platform for skill exchange. Exchange skills with verified peers, get matched by AI, learn through live sessions,
             and earn verifiable certificates — all in one platform.
           </motion.p>
 

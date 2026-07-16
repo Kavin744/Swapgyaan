@@ -48,7 +48,7 @@ const Auth = () => {
     }
   };
 
-  const formTitle = isForgot ? "Reset password" : isLogin ? "Welcome back" : "Create account";
+  const formTitle = isForgot ? "Reset password" : isLogin ? "Welcome back" : "Join SwapGyaan AI";
   const formSubtitle = isForgot
     ? "Enter your email to receive a reset link"
     : isLogin
